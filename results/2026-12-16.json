@@ -1,0 +1,10 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16 21:20",
+ "status": "error",
+ "notice": "只做分析，不給買賣建議、目標價或進出場指示。",
+ "errors": [
+  "缺少金鑰：請在 GitHub Secrets 放 OPENAI_API_KEY、GEMINI_API_KEY"
+ ],
+ "est_cost_usd": 0
+}
