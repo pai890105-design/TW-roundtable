@@ -1,10 +1,10 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16 21:20",
+ "generated_at": "2026-12-16 21:24",
  "status": "error",
  "notice": "只做分析，不給買賣建議、目標價或進出場指示。",
  "errors": [
-  "缺少金鑰：請在 GitHub Secrets 放 OPENAI_API_KEY、GEMINI_API_KEY"
+  "GPT 失敗：HTTP 401: {\n  \"error\": {\n    \"code\": \"invalid_api_key\",\n    \"message\": \"Incorrect API key provided: OPENAI_A**_KEY. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"param\": null,\n    \"type\": \"invalid_request_error\"\n  }\n}"
  ],
  "est_cost_usd": 0
 }
