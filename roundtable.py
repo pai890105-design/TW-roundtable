@@ -294,7 +294,7 @@ def write(result):
     print(f"{path} status={result['status']} est_cost_usd={result['est_cost_usd']}")
     for err in result["errors"]:
         print("ERROR:", err)
-    return 0
+    return 1 if result["status"] == "error" else 0   # 出錯時 GitHub 顯示紅色，結果檔照樣存回
 
 
 if __name__ == "__main__":
