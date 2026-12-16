@@ -46,6 +46,9 @@ def http_json(url, body=None, headers=None, timeout=300):
             return json.loads(r.read().decode())
     except urllib.error.HTTPError as e:
         detail = e.read().decode(errors="replace")[:500]
+        # 結果檔是公開的：把錯誤訊息裡任何像金鑰的片段遮掉
+        detail = re.sub(r"(provided:\s*)\S+", r"\1[已隱藏]", detail)
+        detail = re.sub(r"(sk-|AIza)[A-Za-z0-9_\-\*]+", r"\1[已隱藏]", detail)
         raise RuntimeError(f"HTTP {e.code}: {detail}") from None
 
 
