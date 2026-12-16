@@ -1,4 +1,4 @@
-name: 台股三方討論（GPT + Grok）
+name: 台股三方討論（GPT + Gemini）
 
 on:
   schedule:
@@ -20,12 +20,12 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
-      - name: 呼叫 GPT 與 Grok
+      - name: 呼叫 GPT 與 Gemini
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
-          XAI_MODEL: ${{ vars.XAI_MODEL }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           MONTHLY_CAP_USD: ${{ vars.MONTHLY_CAP_USD }}
         run: python3 roundtable.py
 
