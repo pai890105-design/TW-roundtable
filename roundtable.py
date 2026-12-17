@@ -237,7 +237,7 @@ def gemini_ping(key):
     body = {"contents": [{"role": "user", "parts": [{"text": "回答 OK 兩個字"}]}]}
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
     try:
-        resp = http_json(url, body, {"x-goog-api-key": key}, timeout=60)
+        resp = http_json(url, body, {"x-goog-api-key": key}, timeout=240)
         return "ok：" + gemini_text(resp)[:20]
     except Exception as e:
         return f"失敗：{str(e)[:300]}"
