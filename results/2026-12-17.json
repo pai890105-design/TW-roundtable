@@ -1,11 +1,39 @@
 {
  "date": "2026-12-17",
- "generated_at": "2026-12-17 12:16",
+ "generated_at": "2026-12-17 12:21",
  "status": "error",
  "notice": "只做分析，不給買賣建議、目標價或進出場指示。",
  "errors": [
-  "GPT 失敗：HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}"
+  "GPT 沒有回傳可讀的候選名單（原文在 gpt.raw_text）"
  ],
- "gemini_key_check": "ok（gemini-3.5-flash-lite）：OK",
- "est_cost_usd": 0
+ "gpt": {
+  "model": "gpt-6.2-sol",
+  "parsed": {
+   "market_open": true,
+   "date": "2026-12-17",
+   "market_summary": "依臺灣證券交易所公布的開休市日程，2026 年 12 月 17 日為正常交易日。查詢時為台北時間 12:21，台股尚未收盤，因此不以盤中數字或 12 月 16 日的收盤行情代替今日盤後資料，也暫不提名 12 月 18 日的觀察個股。",
+   "candidates": []
+  },
+  "raw_text": "```json\n{\n  \"market_open\": true,\n  \"date\": \"2026-12-17\",\n  \"market_summary\": \"依臺灣證券交易所公布的開休市日程，2026 年 12 月 17 日為正常交易日。查詢時為台北時間 12:21，台股尚未收盤，因此不以盤中數字或 12 月 16 日的收盤行情代替今日盤後資料，也暫不提名 12 月 18 日的觀察個股。\",\n  \"candidates\": []\n}\n```",
+  "sources": [],
+  "usage": {
+   "input_tokens": 13217,
+   "input_tokens_details": {
+    "cache_write_tokens": 4825,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 4825
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 291,
+   "output_tokens_details": {
+    "reasoning_tokens": 161
+   },
+   "total_tokens": 13508
+  },
+  "web_searches": 2,
+  "est_cost_usd": 0.0493
+ },
+ "est_cost_usd": 0.0493
 }
