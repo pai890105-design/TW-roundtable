@@ -263,6 +263,9 @@ def main():
     os.makedirs(OUT_DIR, exist_ok=True)
     result = {"date": TODAY, "generated_at": NOW.strftime("%Y-%m-%d %H:%M"), "status": "ok",
               "notice": NOTICE, "errors": []}
+    if NOW.hour * 60 + NOW.minute < 14 * 60 + 30 and not os.environ.get("FORCE_RUN"):
+        result.update(status="too_early", errors=["台股 13:30 收盤，資料約 14:30 後才齊，這時跑不呼叫 API，避免白花錢"])
+        return write(result)
     spent = month_spent()
     if spent >= MONTHLY_CAP_USD:
         result.update(status="skipped_budget",
