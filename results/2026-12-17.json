@@ -1,0 +1,10 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17 12:13",
+ "status": "error",
+ "notice": "只做分析，不給買賣建議、目標價或進出場指示。",
+ "errors": [
+  "GPT 失敗：HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}"
+ ],
+ "est_cost_usd": 0
+}
