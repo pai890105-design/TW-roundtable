@@ -235,12 +235,15 @@ def run_gemini(key, candidates, checks):
 def gemini_ping(key):
     """GPT 失敗時順便確認 Gemini 金鑰能用（免費、只問一句），方便一次找出所有問題。"""
     body = {"contents": [{"role": "user", "parts": [{"text": "回答 OK 兩個字"}]}]}
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
-    try:
-        resp = http_json(url, body, {"x-goog-api-key": key}, timeout=240)
-        return "ok：" + gemini_text(resp)[:20]
-    except Exception as e:
-        return f"失敗：{str(e)[:300]}"
+    notes = []
+    for model in (GEMINI_MODEL, GEMINI_FALLBACK):
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        try:
+            resp = http_json(url, body, {"x-goog-api-key": key}, timeout=240)
+            return f"ok（{model}）：" + gemini_text(resp)[:20]
+        except Exception as e:
+            notes.append(f"{model} 失敗：{str(e)[:200]}")
+    return "；".join(notes)
 
 
 # ---------------- 每月花費上限 ----------------
