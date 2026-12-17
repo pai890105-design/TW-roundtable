@@ -4,6 +4,8 @@ on:
   schedule:
     # 平日台北 16:37（UTC 08:37）。GitHub 排程常延遲 5 到 30 分鐘，所以 Claude 的大補帖排在 17:45 之後讀。
     - cron: "37 8 * * 1-5"
+    # 備用：GitHub 排程偶爾會漏跑，17:07 再試一次；今天已經成功就自動略過，不會重複花錢。
+    - cron: "7 9 * * 1-5"
   workflow_dispatch: {}   # 可在 Actions 頁面手動按 Run workflow 試跑
 
 permissions:

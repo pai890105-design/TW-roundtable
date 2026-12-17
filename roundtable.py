@@ -263,6 +263,16 @@ def main():
     os.makedirs(OUT_DIR, exist_ok=True)
     result = {"date": TODAY, "generated_at": NOW.strftime("%Y-%m-%d %H:%M"), "status": "ok",
               "notice": NOTICE, "errors": []}
+    done_path = os.path.join(OUT_DIR, f"{TODAY}.json")
+    if os.path.exists(done_path) and not os.environ.get("FORCE_RUN"):
+        try:
+            with open(done_path) as f:
+                prev = json.load(f).get("status")
+        except Exception:
+            prev = None
+        if prev in ("ok", "partial", "market_closed"):  # 備用排程：今天已經跑成功就不再花錢
+            print(f"今天已有結果（{prev}），略過")
+            return 0
     if NOW.hour * 60 + NOW.minute < 14 * 60 + 30 and not os.environ.get("FORCE_RUN"):
         result.update(status="too_early", errors=["台股 13:30 收盤，資料約 14:30 後才齊，這時跑不呼叫 API，避免白花錢"])
         return write(result)
