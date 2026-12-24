@@ -1,10 +1,763 @@
 {
  "date": "2026-12-24",
- "generated_at": "2026-12-24 00:31",
- "status": "too_early",
+ "generated_at": "2026-12-24 23:54",
+ "status": "ok",
  "notice": "只做分析，不給買賣建議、目標價或進出場指示。",
- "errors": [
-  "台股 13:30 收盤，資料約 14:30 後才齊，這時跑不呼叫 API，避免白花錢"
+ "errors": [],
+ "gpt": {
+  "model": "gpt-6.2-sol",
+  "parsed": {
+   "market_open": true,
+   "date": "2026-12-24",
+   "market_summary": "台股今日正常開市，加權指數收38,040.02點，上漲768.89點（2.06%），成交金額5,732.27億元，低於前一交易日的7,081.14億元。台積電上漲2.66%，機電類股上漲2.40%、金融類股上漲0.83%，盤面反彈以電子股為主。12月25日因行憲紀念日休市，以下觀察日為下一交易日12月28日。 ([money.udn.com](https://money.udn.com/money/story/5607/9960238?from=udnamp-referralnews_ch1001artbottom&utm_source=openai))",
+   "candidates": [
+    {
+     "code": "2330",
+     "name": "台積電",
+     "today_move": "收2,120元，上漲55元（2.66%），成交13,512張；經濟日報2026年12月24日收盤報導。 ([money.udn.com](https://money.udn.com/money/story/12509/9960274?from=edn_newest_index&utm_source=openai))",
+     "catalyst": "12月24日盤面反彈的焦點之一是美國晶片出口法案的不確定性；市場報導指出，美國總統暗示可能否決法案，但尚非定案。 ([tw.stock.yahoo.com](https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E9%80%B1%E7%B7%9A%E8%B7%8C397%E9%BB%9E-%E6%9C%AC%E9%80%B1%E4%BB%8D%E6%9C%AA%E7%AB%99%E5%9B%9E4%E8%90%AC%E9%BB%9E%E5%A4%A7%E9%97%9C-100533544.html?utm_source=openai))",
+     "fundamentals": "12月10日公告11月營收約5,619億元，年增63.5%、月減4.3%；前11月累計年增45.3%，營收有支撐，但無法抵銷政策消息引發的短線波動。 ([pr.tsmc.com](https://pr.tsmc.com/system/files/newspdf/attachment/11903db64c8696f6d2bd33216aea5a54b8eab8d2/November%202026%20%28C%29_final_wmn.pdf?utm_source=openai#page=1))",
+     "score": 5,
+     "reason": "累計營收成長強，下一交易日可用來辨別半導體反彈能否延續，而不只是政策疑慮暫時降溫。"
+    },
+    {
+     "code": "2308",
+     "name": "台達電",
+     "today_move": "上漲4.54%（經濟日報2026年12月24日收盤報導），成交9,092張（Yahoo股市同日14:30更新）。 ([money.udn.com](https://money.udn.com/money/story/12509/9960274?from=edn_newest_index&utm_source=openai))",
+     "catalyst": "AI資料中心的高壓直流供電布局是近期題材；12月24日漲幅高於大盤，下一交易日可觀察電源類股是否延續相對強勢。 ([tw.stock.yahoo.com](https://tw.stock.yahoo.com/quote/1301.TW/?utm_source=openai))",
+     "fundamentals": "12月9日公告11月營收719.59億元，年增42.37%、月減約3.6%；前11月累計年增36.9%，足以支撐成長題材，但不能單靠營收推斷下一交易日續漲。 ([tw.stock.yahoo.com](https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E5%8F%B0%E9%81%94%E9%9B%BB-2026%E5%B9%B411%E6%9C%88%E5%90%88%E4%BD%B5%E7%87%9F%E6%94%B6719-59%E5%84%84%E5%85%83-%E5%B9%B4%E5%A2%9E42-064306186.html?utm_source=openai))",
+     "score": 4,
+     "reason": "累計營收維持高成長，但單月回落，短線重點是電源題材能否在大盤反彈之外維持強度。"
+    },
+    {
+     "code": "2891",
+     "name": "中信金",
+     "today_move": "收56.40元，上漲1.20元（2.17%）；Yahoo股市2026年12月24日14:30行情所列成交金額為112.54億元，不含盤後定價、零股、鉅額、拍賣及標購。 ([tw.stock.yahoo.com](https://tw.stock.yahoo.com/quote/2891?utm_source=openai))",
+     "catalyst": "12月24日股價上漲，但三大法人合計賣超約1.73萬張；下一交易日可觀察股價與法人籌碼的背離是否延續。 ([ww2.money-link.com.tw](https://ww2.money-link.com.tw/RealTimeNews/NewsContent.aspx?PU=1002&SN=6401355001&utm_source=openai))",
+     "fundamentals": "12月10日公告11月自結稅後盈餘55.15億元，前11月累計740.65億元、每股稅後盈餘3.73元；獲利有支撐，但不代表法人賣壓已經消化。 ([moneydj.com](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ae1a7d02-aa79-4c0f-af0a-dc0e1441febe&utm_source=openai))",
+     "score": 4,
+     "reason": "獲利提供基本面支撐，價漲與法人賣超並存，讓下一交易日的承接力值得觀察。"
+    },
+    {
+     "code": "2603",
+     "name": "長榮",
+     "today_move": "收256元，上漲0.50元（0.19%），成交4,819張；Yahoo股市2026年12月24日14:30更新。 ([tw.stock.yahoo.com](https://tw.stock.yahoo.com/quote/2603.TW/income-statement?utm_source=openai))",
+     "catalyst": "貨櫃運價與節後訂艙是觀察重點；12月9日中央社報導，業者指出短期需求趨緩，預期節後貨量逐步回溫，仍待實際貨量驗證。 ([tw.finance.yahoo.com](https://tw.finance.yahoo.com/quote/2603/news?utm_source=openai))",
+     "fundamentals": "12月8日公告11月營收507.25億元，年增83.57%、月減5.37%；前三季每股盈餘32.77元。獲利與年增幅有支撐，但月減及運價波動限制短線能見度。 ([tw.stock.yahoo.com](https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E9%95%B7%E6%A6%AE-2026%E5%B9%B411%E6%9C%88%E5%90%88%E4%BD%B5%E7%87%9F%E6%94%B6507-25%E5%84%84%E5%85%83-%E5%B9%B4%E5%A2%9E83-095209851.html/?utm_source=openai))",
+     "score": 4,
+     "reason": "營收年增強勁，但今日漲幅明顯落後大盤，適合觀察航運是否出現獨立於電子股的行情。"
+    },
+    {
+     "code": "1301",
+     "name": "台塑",
+     "today_move": "收59元，上漲0.80元（1.37%），成交7,529張；Yahoo股市2026年12月24日14:30更新。 ([tw.stock.yahoo.com](https://tw.stock.yahoo.com/quote/1301.TW/revenue?utm_source=openai))",
+     "catalyst": "MoneyDJ於12月23日報導，台塑接手JFE Steel持有的台塑河靜開曼4.09%股權；這是轉投資題材，不能直接解讀為石化本業改善。 ([tw.stock.yahoo.com](https://tw.stock.yahoo.com/quote/1301/?utm_source=openai))",
+     "fundamentals": "12月8日公告11月營收149.76億元、年增11.85%，但前11月累計僅年增1.86%；公司也指出11月主要產品銷量較10月減少，對下一交易日走勢的基本面支撐有限。 ([tw.stock.yahoo.com](https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E5%8F%B0%E5%A1%91-2026%E5%B9%B411%E6%9C%88%E5%90%88%E4%BD%B5%E7%87%9F%E6%94%B6149-76%E5%84%84%E5%85%83-%E5%B9%B4%E5%A2%9E11-054211675.html?utm_source=openai))",
+     "score": 3,
+     "reason": "轉投資有新進展，但本業銷量仍承壓，不宜把單日反彈視為石化景氣反轉。"
+    }
+   ]
+  },
+  "raw_text": "```json\n{\n  \"market_open\": true,\n  \"date\": \"2026-12-24\",\n  \"market_summary\": \"台股今日正常開市，加權指數收38,040.02點，上漲768.89點（2.06%），成交金額5,732.27億元，低於前一交易日的7,081.14億元。台積電上漲2.66%，機電類股上漲2.40%、金融類股上漲0.83%，盤面反彈以電子股為主。12月25日因行憲紀念日休市，以下觀察日為下一交易日12月28日。 ([money.udn.com](https://money.udn.com/money/story/5607/9960238?from=udnamp-referralnews_ch1001artbottom&utm_source=openai))\",\n  \"candidates\": [\n    {\n      \"code\": \"2330\",\n      \"name\": \"台積電\",\n      \"today_move\": \"收2,120元，上漲55元（2.66%），成交13,512張；經濟日報2026年12月24日收盤報導。 ([money.udn.com](https://money.udn.com/money/story/12509/9960274?from=edn_newest_index&utm_source=openai))\",\n      \"catalyst\": \"12月24日盤面反彈的焦點之一是美國晶片出口法案的不確定性；市場報導指出，美國總統暗示可能否決法案，但尚非定案。 ([tw.stock.yahoo.com](https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E9%80%B1%E7%B7%9A%E8%B7%8C397%E9%BB%9E-%E6%9C%AC%E9%80%B1%E4%BB%8D%E6%9C%AA%E7%AB%99%E5%9B%9E4%E8%90%AC%E9%BB%9E%E5%A4%A7%E9%97%9C-100533544.html?utm_source=openai))\",\n      \"fundamentals\": \"12月10日公告11月營收約5,619億元，年增63.5%、月減4.3%；前11月累計年增45.3%，營收有支撐，但無法抵銷政策消息引發的短線波動。 ([pr.tsmc.com](https://pr.tsmc.com/system/files/newspdf/attachment/11903db64c8696f6d2bd33216aea5a54b8eab8d2/November%202026%20%28C%29_final_wmn.pdf?utm_source=openai#page=1))\",\n      \"score\": 5,\n      \"reason\": \"累計營收成長強，下一交易日可用來辨別半導體反彈能否延續，而不只是政策疑慮暫時降溫。\"\n    },\n    {\n      \"code\": \"2308\",\n      \"name\": \"台達電\",\n      \"today_move\": \"上漲4.54%（經濟日報2026年12月24日收盤報導），成交9,092張（Yahoo股市同日14:30更新）。 ([money.udn.com](https://money.udn.com/money/story/12509/9960274?from=edn_newest_index&utm_source=openai))\",\n      \"catalyst\": \"AI資料中心的高壓直流供電布局是近期題材；12月24日漲幅高於大盤，下一交易日可觀察電源類股是否延續相對強勢。 ([tw.stock.yahoo.com](https://tw.stock.yahoo.com/quote/1301.TW/?utm_source=openai))\",\n      \"fundamentals\": \"12月9日公告11月營收719.59億元，年增42.37%、月減約3.6%；前11月累計年增36.9%，足以支撐成長題材，但不能單靠營收推斷下一交易日續漲。 ([tw.stock.yahoo.com](https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E5%8F%B0%E9%81%94%E9%9B%BB-2026%E5%B9%B411%E6%9C%88%E5%90%88%E4%BD%B5%E7%87%9F%E6%94%B6719-59%E5%84%84%E5%85%83-%E5%B9%B4%E5%A2%9E42-064306186.html?utm_source=openai))\",\n      \"score\": 4,\n      \"reason\": \"累計營收維持高成長，但單月回落，短線重點是電源題材能否在大盤反彈之外維持強度。\"\n    },\n    {\n      \"code\": \"2891\",\n      \"name\": \"中信金\",\n      \"today_move\": \"收56.40元，上漲1.20元（2.17%）；Yahoo股市2026年12月24日14:30行情所列成交金額為112.54億元，不含盤後定價、零股、鉅額、拍賣及標購。 ([tw.stock.yahoo.com](https://tw.stock.yahoo.com/quote/2891?utm_source=openai))\",\n      \"catalyst\": \"12月24日股價上漲，但三大法人合計賣超約1.73萬張；下一交易日可觀察股價與法人籌碼的背離是否延續。 ([ww2.money-link.com.tw](https://ww2.money-link.com.tw/RealTimeNews/NewsContent.aspx?PU=1002&SN=6401355001&utm_source=openai))\",\n      \"fundamentals\": \"12月10日公告11月自結稅後盈餘55.15億元，前11月累計740.65億元、每股稅後盈餘3.73元；獲利有支撐，但不代表法人賣壓已經消化。 ([moneydj.com](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ae1a7d02-aa79-4c0f-af0a-dc0e1441febe&utm_source=openai))\",\n      \"score\": 4,\n      \"reason\": \"獲利提供基本面支撐，價漲與法人賣超並存，讓下一交易日的承接力值得觀察。\"\n    },\n    {\n      \"code\": \"2603\",\n      \"name\": \"長榮\",\n      \"today_move\": \"收256元，上漲0.50元（0.19%），成交4,819張；Yahoo股市2026年12月24日14:30更新。 ([tw.stock.yahoo.com](https://tw.stock.yahoo.com/quote/2603.TW/income-statement?utm_source=openai))\",\n      \"catalyst\": \"貨櫃運價與節後訂艙是觀察重點；12月9日中央社報導，業者指出短期需求趨緩，預期節後貨量逐步回溫，仍待實際貨量驗證。 ([tw.finance.yahoo.com](https://tw.finance.yahoo.com/quote/2603/news?utm_source=openai))\",\n      \"fundamentals\": \"12月8日公告11月營收507.25億元，年增83.57%、月減5.37%；前三季每股盈餘32.77元。獲利與年增幅有支撐，但月減及運價波動限制短線能見度。 ([tw.stock.yahoo.com](https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E9%95%B7%E6%A6%AE-2026%E5%B9%B411%E6%9C%88%E5%90%88%E4%BD%B5%E7%87%9F%E6%94%B6507-25%E5%84%84%E5%85%83-%E5%B9%B4%E5%A2%9E83-095209851.html/?utm_source=openai))\",\n      \"score\": 4,\n      \"reason\": \"營收年增強勁，但今日漲幅明顯落後大盤，適合觀察航運是否出現獨立於電子股的行情。\"\n    },\n    {\n      \"code\": \"1301\",\n      \"name\": \"台塑\",\n      \"today_move\": \"收59元，上漲0.80元（1.37%），成交7,529張；Yahoo股市2026年12月24日14:30更新。 ([tw.stock.yahoo.com](https://tw.stock.yahoo.com/quote/1301.TW/revenue?utm_source=openai))\",\n      \"catalyst\": \"MoneyDJ於12月23日報導，台塑接手JFE Steel持有的台塑河靜開曼4.09%股權；這是轉投資題材，不能直接解讀為石化本業改善。 ([tw.stock.yahoo.com](https://tw.stock.yahoo.com/quote/1301/?utm_source=openai))\",\n      \"fundamentals\": \"12月8日公告11月營收149.76億元、年增11.85%，但前11月累計僅年增1.86%；公司也指出11月主要產品銷量較10月減少，對下一交易日走勢的基本面支撐有限。 ([tw.stock.yahoo.com](https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E5%8F%B0%E5%A1%91-2026%E5%B9%B411%E6%9C%88%E5%90%88%E4%BD%B5%E7%87%9F%E6%94%B6149-76%E5%84%84%E5%85%83-%E5%B9%B4%E5%A2%9E11-054211675.html?utm_source=openai))\",\n      \"score\": 3,\n      \"reason\": \"轉投資有新進展，但本業銷量仍承壓，不宜把單日反彈視為石化景氣反轉。\"\n    }\n  ]\n}\n```",
+  "sources": [
+   "https://money.udn.com/money/story/5607/9960238?from=udnamp-referralnews_ch1001artbottom&utm_source=openai",
+   "https://money.udn.com/money/story/12509/9960274?from=edn_newest_index&utm_source=openai",
+   "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E9%80%B1%E7%B7%9A%E8%B7%8C397%E9%BB%9E-%E6%9C%AC%E9%80%B1%E4%BB%8D%E6%9C%AA%E7%AB%99%E5%9B%9E4%E8%90%AC%E9%BB%9E%E5%A4%A7%E9%97%9C-100533544.html?utm_source=openai",
+   "https://pr.tsmc.com/system/files/newspdf/attachment/11903db64c8696f6d2bd33216aea5a54b8eab8d2/November%202026%20%28C%29_final_wmn.pdf?utm_source=openai#page=1",
+   "https://tw.stock.yahoo.com/quote/1301.TW/?utm_source=openai",
+   "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E5%8F%B0%E9%81%94%E9%9B%BB-2026%E5%B9%B411%E6%9C%88%E5%90%88%E4%BD%B5%E7%87%9F%E6%94%B6719-59%E5%84%84%E5%85%83-%E5%B9%B4%E5%A2%9E42-064306186.html?utm_source=openai",
+   "https://tw.stock.yahoo.com/quote/2891?utm_source=openai",
+   "https://ww2.money-link.com.tw/RealTimeNews/NewsContent.aspx?PU=1002&SN=6401355001&utm_source=openai",
+   "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ae1a7d02-aa79-4c0f-af0a-dc0e1441febe&utm_source=openai",
+   "https://tw.stock.yahoo.com/quote/2603.TW/income-statement?utm_source=openai",
+   "https://tw.finance.yahoo.com/quote/2603/news?utm_source=openai",
+   "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E9%95%B7%E6%A6%AE-2026%E5%B9%B411%E6%9C%88%E5%90%88%E4%BD%B5%E7%87%9F%E6%94%B6507-25%E5%84%84%E5%85%83-%E5%B9%B4%E5%A2%9E83-095209851.html/?utm_source=openai",
+   "https://tw.stock.yahoo.com/quote/1301.TW/revenue?utm_source=openai",
+   "https://tw.stock.yahoo.com/quote/1301/?utm_source=openai",
+   "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E5%8F%B0%E5%A1%91-2026%E5%B9%B411%E6%9C%88%E5%90%88%E4%BD%B5%E7%87%9F%E6%94%B6149-76%E5%84%84%E5%85%83-%E5%B9%B4%E5%A2%9E11-054211675.html?utm_source=openai"
+  ],
+  "usage": {
+   "input_tokens": 32698,
+   "input_tokens_details": {
+    "cache_write_tokens": 4825,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 4825
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2551,
+   "output_tokens_details": {
+    "reasoning_tokens": 807
+   },
+   "total_tokens": 35249
+  },
+  "web_searches": 7,
+  "est_cost_usd": 0.1609
+ },
+ "finmind": [
+  {
+   "code": "2330",
+   "date": "2026-12-24",
+   "close": 2120.0,
+   "volume_shares": 14879244,
+   "verified": true,
+   "change": 55.0,
+   "change_pct": 2.66,
+   "closes_10d": [
+    2010.0,
+    2050.0,
+    2000.0,
+    2020.0,
+    2090.0,
+    2125.0,
+    2195.0,
+    2145.0,
+    2065.0,
+    2120.0
+   ],
+   "margin": [
+    {
+     "date": "2026-12-22",
+     "MarginPurchaseTodayBalance": 27968,
+     "MarginPurchaseYesterdayBalance": 27413,
+     "ShortSaleTodayBalance": 24,
+     "ShortSaleYesterdayBalance": 26
+    },
+    {
+     "date": "2026-12-23",
+     "MarginPurchaseTodayBalance": 27988,
+     "MarginPurchaseYesterdayBalance": 27968,
+     "ShortSaleTodayBalance": 16,
+     "ShortSaleYesterdayBalance": 24
+    },
+    {
+     "date": "2026-12-24",
+     "MarginPurchaseTodayBalance": 27570,
+     "MarginPurchaseYesterdayBalance": 27988,
+     "ShortSaleTodayBalance": 19,
+     "ShortSaleYesterdayBalance": 16
+    }
+   ],
+   "institutional": [
+    {
+     "date": "2026-12-22",
+     "name": "Foreign_Dealer_Self",
+     "net": 0
+    },
+    {
+     "date": "2026-12-22",
+     "name": "Dealer_self",
+     "net": 162120
+    },
+    {
+     "date": "2026-12-22",
+     "name": "Dealer_Hedging",
+     "net": 582711
+    },
+    {
+     "date": "2026-12-22",
+     "name": "Foreign_Investor",
+     "net": -6569925
+    },
+    {
+     "date": "2026-12-22",
+     "name": "Investment_Trust",
+     "net": 343492
+    },
+    {
+     "date": "2026-12-23",
+     "name": "Foreign_Dealer_Self",
+     "net": 0
+    },
+    {
+     "date": "2026-12-23",
+     "name": "Investment_Trust",
+     "net": -66728
+    },
+    {
+     "date": "2026-12-23",
+     "name": "Dealer_self",
+     "net": -298237
+    },
+    {
+     "date": "2026-12-23",
+     "name": "Dealer_Hedging",
+     "net": 736082
+    },
+    {
+     "date": "2026-12-23",
+     "name": "Foreign_Investor",
+     "net": -3410843
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Foreign_Dealer_Self",
+     "net": 0
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Investment_Trust",
+     "net": 134312
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Dealer_self",
+     "net": 253585
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Dealer_Hedging",
+     "net": 399341
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Foreign_Investor",
+     "net": 3014681
+    }
+   ]
+  },
+  {
+   "code": "2308",
+   "date": "2026-12-24",
+   "close": 1035.0,
+   "volume_shares": 9403400,
+   "verified": true,
+   "change": 45.0,
+   "change_pct": 4.55,
+   "closes_10d": [
+    955.0,
+    940.0,
+    919.0,
+    971.0,
+    1035.0,
+    1050.0,
+    1110.0,
+    1060.0,
+    990.0,
+    1035.0
+   ],
+   "margin": [
+    {
+     "date": "2026-12-22",
+     "MarginPurchaseTodayBalance": 9059,
+     "MarginPurchaseYesterdayBalance": 9019,
+     "ShortSaleTodayBalance": 108,
+     "ShortSaleYesterdayBalance": 179
+    },
+    {
+     "date": "2026-12-23",
+     "MarginPurchaseTodayBalance": 8778,
+     "MarginPurchaseYesterdayBalance": 9059,
+     "ShortSaleTodayBalance": 91,
+     "ShortSaleYesterdayBalance": 108
+    },
+    {
+     "date": "2026-12-24",
+     "MarginPurchaseTodayBalance": 8686,
+     "MarginPurchaseYesterdayBalance": 8778,
+     "ShortSaleTodayBalance": 138,
+     "ShortSaleYesterdayBalance": 91
+    }
+   ],
+   "institutional": [
+    {
+     "date": "2026-12-22",
+     "name": "Foreign_Investor",
+     "net": -867043
+    },
+    {
+     "date": "2026-12-22",
+     "name": "Foreign_Dealer_Self",
+     "net": 0
+    },
+    {
+     "date": "2026-12-22",
+     "name": "Dealer_self",
+     "net": -3865
+    },
+    {
+     "date": "2026-12-22",
+     "name": "Dealer_Hedging",
+     "net": -16368
+    },
+    {
+     "date": "2026-12-22",
+     "name": "Investment_Trust",
+     "net": 65929
+    },
+    {
+     "date": "2026-12-23",
+     "name": "Foreign_Dealer_Self",
+     "net": 0
+    },
+    {
+     "date": "2026-12-23",
+     "name": "Investment_Trust",
+     "net": -142079
+    },
+    {
+     "date": "2026-12-23",
+     "name": "Dealer_self",
+     "net": 2298
+    },
+    {
+     "date": "2026-12-23",
+     "name": "Dealer_Hedging",
+     "net": -2854
+    },
+    {
+     "date": "2026-12-23",
+     "name": "Foreign_Investor",
+     "net": -880004
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Foreign_Investor",
+     "net": 861871
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Foreign_Dealer_Self",
+     "net": 0
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Investment_Trust",
+     "net": -107398
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Dealer_self",
+     "net": 18912
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Dealer_Hedging",
+     "net": 111371
+    }
+   ]
+  },
+  {
+   "code": "2891",
+   "date": "2026-12-24",
+   "close": 56.4,
+   "volume_shares": 200265534,
+   "verified": true,
+   "change": 1.2,
+   "change_pct": 2.17,
+   "closes_10d": [
+    57.0,
+    57.2,
+    55.3,
+    54.6,
+    54.6,
+    52.8,
+    55.3,
+    55.1,
+    55.2,
+    56.4
+   ],
+   "margin": [
+    {
+     "date": "2026-12-22",
+     "MarginPurchaseTodayBalance": 7745,
+     "MarginPurchaseYesterdayBalance": 7926,
+     "ShortSaleTodayBalance": 96,
+     "ShortSaleYesterdayBalance": 140
+    },
+    {
+     "date": "2026-12-23",
+     "MarginPurchaseTodayBalance": 7806,
+     "MarginPurchaseYesterdayBalance": 7745,
+     "ShortSaleTodayBalance": 105,
+     "ShortSaleYesterdayBalance": 96
+    },
+    {
+     "date": "2026-12-24",
+     "MarginPurchaseTodayBalance": 7267,
+     "MarginPurchaseYesterdayBalance": 7806,
+     "ShortSaleTodayBalance": 113,
+     "ShortSaleYesterdayBalance": 105
+    }
+   ],
+   "institutional": [
+    {
+     "date": "2026-12-22",
+     "name": "Foreign_Investor",
+     "net": 99681615
+    },
+    {
+     "date": "2026-12-22",
+     "name": "Foreign_Dealer_Self",
+     "net": 0
+    },
+    {
+     "date": "2026-12-22",
+     "name": "Dealer_self",
+     "net": 367196
+    },
+    {
+     "date": "2026-12-22",
+     "name": "Dealer_Hedging",
+     "net": 475584
+    },
+    {
+     "date": "2026-12-22",
+     "name": "Investment_Trust",
+     "net": -142946475
+    },
+    {
+     "date": "2026-12-23",
+     "name": "Foreign_Investor",
+     "net": 110097486
+    },
+    {
+     "date": "2026-12-23",
+     "name": "Foreign_Dealer_Self",
+     "net": 0
+    },
+    {
+     "date": "2026-12-23",
+     "name": "Dealer_self",
+     "net": 417157
+    },
+    {
+     "date": "2026-12-23",
+     "name": "Dealer_Hedging",
+     "net": 980368
+    },
+    {
+     "date": "2026-12-23",
+     "name": "Investment_Trust",
+     "net": -133073457
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Foreign_Investor",
+     "net": 120088867
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Foreign_Dealer_Self",
+     "net": 0
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Investment_Trust",
+     "net": -138132997
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Dealer_self",
+     "net": 404835
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Dealer_Hedging",
+     "net": 385025
+    }
+   ]
+  },
+  {
+   "code": "2603",
+   "date": "2026-12-24",
+   "close": 256.0,
+   "volume_shares": 4867416,
+   "verified": true,
+   "change": -0.5,
+   "change_pct": -0.19,
+   "closes_10d": [
+    251.5,
+    251.5,
+    247.0,
+    243.5,
+    252.0,
+    251.5,
+    262.0,
+    259.5,
+    256.5,
+    256.0
+   ],
+   "margin": [
+    {
+     "date": "2026-12-22",
+     "MarginPurchaseTodayBalance": 5717,
+     "MarginPurchaseYesterdayBalance": 5823,
+     "ShortSaleTodayBalance": 301,
+     "ShortSaleYesterdayBalance": 304
+    },
+    {
+     "date": "2026-12-23",
+     "MarginPurchaseTodayBalance": 5701,
+     "MarginPurchaseYesterdayBalance": 5717,
+     "ShortSaleTodayBalance": 291,
+     "ShortSaleYesterdayBalance": 301
+    },
+    {
+     "date": "2026-12-24",
+     "MarginPurchaseTodayBalance": 5798,
+     "MarginPurchaseYesterdayBalance": 5701,
+     "ShortSaleTodayBalance": 301,
+     "ShortSaleYesterdayBalance": 291
+    }
+   ],
+   "institutional": [
+    {
+     "date": "2026-12-22",
+     "name": "Foreign_Investor",
+     "net": -1583738
+    },
+    {
+     "date": "2026-12-22",
+     "name": "Foreign_Dealer_Self",
+     "net": 0
+    },
+    {
+     "date": "2026-12-22",
+     "name": "Investment_Trust",
+     "net": 1171069
+    },
+    {
+     "date": "2026-12-22",
+     "name": "Dealer_self",
+     "net": 2005
+    },
+    {
+     "date": "2026-12-22",
+     "name": "Dealer_Hedging",
+     "net": -28777
+    },
+    {
+     "date": "2026-12-23",
+     "name": "Foreign_Investor",
+     "net": -1537878
+    },
+    {
+     "date": "2026-12-23",
+     "name": "Foreign_Dealer_Self",
+     "net": 0
+    },
+    {
+     "date": "2026-12-23",
+     "name": "Investment_Trust",
+     "net": 1463084
+    },
+    {
+     "date": "2026-12-23",
+     "name": "Dealer_self",
+     "net": -25100
+    },
+    {
+     "date": "2026-12-23",
+     "name": "Dealer_Hedging",
+     "net": 151578
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Foreign_Investor",
+     "net": -1362671
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Foreign_Dealer_Self",
+     "net": 0
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Investment_Trust",
+     "net": 926227
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Dealer_self",
+     "net": 49000
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Dealer_Hedging",
+     "net": 84469
+    }
+   ]
+  },
+  {
+   "code": "1301",
+   "date": "2026-12-24",
+   "close": 59.0,
+   "volume_shares": 7586417,
+   "verified": true,
+   "change": 0.8,
+   "change_pct": 1.37,
+   "closes_10d": [
+    56.0,
+    56.1,
+    54.1,
+    54.2,
+    57.6,
+    57.7,
+    61.1,
+    58.6,
+    58.2,
+    59.0
+   ],
+   "margin": [
+    {
+     "date": "2026-12-22",
+     "MarginPurchaseTodayBalance": 18794,
+     "MarginPurchaseYesterdayBalance": 18830,
+     "ShortSaleTodayBalance": 785,
+     "ShortSaleYesterdayBalance": 850
+    },
+    {
+     "date": "2026-12-23",
+     "MarginPurchaseTodayBalance": 18883,
+     "MarginPurchaseYesterdayBalance": 18794,
+     "ShortSaleTodayBalance": 542,
+     "ShortSaleYesterdayBalance": 785
+    },
+    {
+     "date": "2026-12-24",
+     "MarginPurchaseTodayBalance": 18661,
+     "MarginPurchaseYesterdayBalance": 18883,
+     "ShortSaleTodayBalance": 539,
+     "ShortSaleYesterdayBalance": 542
+    }
+   ],
+   "institutional": [
+    {
+     "date": "2026-12-22",
+     "name": "Foreign_Investor",
+     "net": -2134676
+    },
+    {
+     "date": "2026-12-22",
+     "name": "Foreign_Dealer_Self",
+     "net": 0
+    },
+    {
+     "date": "2026-12-22",
+     "name": "Investment_Trust",
+     "net": 62318
+    },
+    {
+     "date": "2026-12-22",
+     "name": "Dealer_self",
+     "net": 238000
+    },
+    {
+     "date": "2026-12-22",
+     "name": "Dealer_Hedging",
+     "net": 162332
+    },
+    {
+     "date": "2026-12-23",
+     "name": "Foreign_Investor",
+     "net": 213699
+    },
+    {
+     "date": "2026-12-23",
+     "name": "Foreign_Dealer_Self",
+     "net": 0
+    },
+    {
+     "date": "2026-12-23",
+     "name": "Investment_Trust",
+     "net": 63941
+    },
+    {
+     "date": "2026-12-23",
+     "name": "Dealer_self",
+     "net": -210415
+    },
+    {
+     "date": "2026-12-23",
+     "name": "Dealer_Hedging",
+     "net": 218090
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Foreign_Investor",
+     "net": 934037
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Foreign_Dealer_Self",
+     "net": 0
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Investment_Trust",
+     "net": 13704
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Dealer_self",
+     "net": 141000
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Dealer_Hedging",
+     "net": -6966
+    }
+   ]
+  }
  ],
- "est_cost_usd": 0
+ "gemini": {
+  "model": "gemini-3.5-flash-lite",
+  "parsed": {
+   "reviews": [
+    {
+     "code": "2330",
+     "risk": 3,
+     "bear_case": "台積電受到美國晶片出口法案不確定性影響，雖收盤上漲55元（2.66%）至2120元，但在政策尚未完全底定前，短線波動風險仍然存在。",
+     "chips_note": "12月24日外資買超3,014,681股，融資餘額由27,988張微幅降至27,570張。",
+     "data_issue": "GPT提及成交13,512張，與FinMind實際成交股數14,879,244股（約14,879張）略有出入。"
+    },
+    {
+     "code": "2308",
+     "risk": 4,
+     "bear_case": "台達電單日漲幅達4.55%（收1035元），近10日從919元急拉上來，短線乖離擴大，容易面臨獲利回吐賣壓。",
+     "chips_note": "投信在12月24日賣超107,398股，融資餘額下降至8,686張。",
+     "data_issue": "GPT提及成交9,092張，與FinMind實際成交股數9,403,400股（約9,403張）有落差。"
+    },
+    {
+     "code": "2891",
+     "risk": 5,
+     "bear_case": "中信金價漲2.17%（收56.40元），但投信持續重手倒貨，單日投信賣超高達138,132,997股（約13.8萬張），籌碼面呈現極端背離。",
+     "chips_note": "外資買超120,088,867股，投信賣超138,132,997股，融資餘額下降至7,267張。",
+     "data_issue": "GPT稱三大法人合計賣超約1.73萬張，但僅投信單一法人就賣超逾13萬張，數據描述顯著失真。"
+    },
+    {
+     "code": "2603",
+     "risk": 4,
+     "bear_case": "長榮今日逆勢微跌0.19%（收256元），在整體盤勢反彈下表現疲弱，且短期運價波動與需求趨緩限制了上檔空間。",
+     "chips_note": "12月24日外資賣超1,362,671股，投信買超926,227股，融資餘額微增至5,798張。",
+     "data_issue": "GPT提及成交4,819張，與FinMind實際成交股數4,867,416股（約4,867張）相近但略有差異。"
+    },
+    {
+     "code": "1301",
+     "risk": 3,
+     "bear_case": "台塑本業銷量較上月減少，前11月累計營收年增僅1.86%，單日反彈1.37%（收59元）主要受轉投資題材激勵，本業支撐力道不足。",
+     "chips_note": "12月24日外資買超934,037股，融資餘額下降至18,661張。",
+     "data_issue": "GPT提及成交7,529張，與FinMind實際成交股數7,586,417股（約7,586張）有細微差距。"
+    }
+   ],
+   "overall": "2026年12月24日台股反彈中各標的表現分歧，其中中信金面臨投信龐大賣壓，台達電則有短線乖離過大疑慮，追價需留意籌碼面與基本面背離的風險。"
+  },
+  "raw_text": "{\n  \"reviews\": [\n    {\n      \"code\": \"2330\",\n      \"risk\": 3,\n      \"bear_case\": \"台積電受到美國晶片出口法案不確定性影響，雖收盤上漲55元（2.66%）至2120元，但在政策尚未完全底定前，短線波動風險仍然存在。\",\n      \"chips_note\": \"12月24日外資買超3,014,681股，融資餘額由27,988張微幅降至27,570張。\",\n      \"data_issue\": \"GPT提及成交13,512張，與FinMind實際成交股數14,879,244股（約14,879張）略有出入。\"\n    },\n    {\n      \"code\": \"2308\",\n      \"risk\": 4,\n      \"bear_case\": \"台達電單日漲幅達4.55%（收1035元），近10日從919元急拉上來，短線乖離擴大，容易面臨獲利回吐賣壓。\",\n      \"chips_note\": \"投信在12月24日賣超107,398股，融資餘額下降至8,686張。\",\n      \"data_issue\": \"GPT提及成交9,092張，與FinMind實際成交股數9,403,400股（約9,403張）有落差。\"\n    },\n    {\n      \"code\": \"2891\",\n      \"risk\": 5,\n      \"bear_case\": \"中信金價漲2.17%（收56.40元），但投信持續重手倒貨，單日投信賣超高達138,132,997股（約13.8萬張），籌碼面呈現極端背離。\",\n      \"chips_note\": \"外資買超120,088,867股，投信賣超138,132,997股，融資餘額下降至7,267張。\",\n      \"data_issue\": \"GPT稱三大法人合計賣超約1.73萬張，但僅投信單一法人就賣超逾13萬張，數據描述顯著失真。\"\n    },\n    {\n      \"code\": \"2603\",\n      \"risk\": 4,\n      \"bear_case\": \"長榮今日逆勢微跌0.19%（收256元），在整體盤勢反彈下表現疲弱，且短期運價波動與需求趨緩限制了上檔空間。\",\n      \"chips_note\": \"12月24日外資賣超1,362,671股，投信買超926,227股，融資餘額微增至5,798張。\",\n      \"data_issue\": \"GPT提及成交4,819張，與FinMind實際成交股數4,867,416股（約4,867張）相近但略有差異。\"\n    },\n    {\n      \"code\": \"1301\",\n      \"risk\": 3,\n      \"bear_case\": \"台塑本業銷量較上月減少，前11月累計營收年增僅1.86%，單日反彈1.37%（收59元）主要受轉投資題材激勵，本業支撐力道不足。\",\n      \"chips_note\": \"12月24日外資買超934,037股，融資餘額下降至18,661張。\",\n      \"data_issue\": \"GPT提及成交7,529張，與FinMind實際成交股數7,586,417股（約7,586張）有細微差距。\"\n    }\n  ],\n  \"overall\": \"2026年12月24日台股反彈中各標的表現分歧，其中中信金面臨投信龐大賣壓，台達電則有短線乖離過大疑慮，追價需留意籌碼面與基本面背離的風險。\"\n}",
+  "usage": {
+   "promptTokenCount": 7010,
+   "candidatesTokenCount": 1014,
+   "totalTokenCount": 8024,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 7010
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "est_cost_usd": 0.0
+ },
+ "est_cost_usd": 0.1609
 }
