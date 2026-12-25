@@ -1,10 +1,34 @@
 {
  "date": "2026-12-25",
- "generated_at": "2026-12-25 00:25",
- "status": "too_early",
+ "generated_at": "2026-12-25 23:57",
+ "status": "market_closed",
  "notice": "只做分析，不給買賣建議、目標價或進出場指示。",
- "errors": [
-  "台股 13:30 收盤，資料約 14:30 後才齊，這時跑不呼叫 API，避免白花錢"
- ],
- "est_cost_usd": 0
+ "errors": [],
+ "gpt": {
+  "model": "gpt-6.2-sol",
+  "parsed": {
+   "market_open": false
+  },
+  "raw_text": "```json\n{\"market_open\": false}\n```",
+  "sources": [],
+  "usage": {
+   "input_tokens": 8938,
+   "input_tokens_details": {
+    "cache_write_tokens": 4825,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 4825
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 63,
+   "output_tokens_details": {
+    "reasoning_tokens": 49
+   },
+   "total_tokens": 9001
+  },
+  "web_searches": 1,
+  "est_cost_usd": 0.0285
+ },
+ "est_cost_usd": 0.0285
 }
